@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rajesh Gurung – IT Infrastructure & Security</title>
+<meta name="description" content="IT infrastructure and security professional with 3+ years securing healthcare, education and NGO environments. CrowdStrike, Azure, Intune, Cisco.">
+<meta property="og:title" content="Rajesh Gurung – IT Infrastructure & Security">
+<meta property="og:description" content="Endpoint security, Azure administration and network security across healthcare, education and NGO sectors.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f5f7; --surface:#ffffff; --ink:#13202a; --muted:#4f626f; --line:#d5dee4;
+  --accent:#0b6e6a; --accent-ink:#ffffff; --soft:#dff1ef;
+  --head:"Bricolage Grotesque","Segoe UI",Helvetica,Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#050a14; --surface:rgba(14,26,44,.72); --ink:#e6f1ff; --muted:#93a9c4; --line:#1e3350;
+    --accent:#3de0ff; --accent-ink:#021821; --soft:rgba(61,224,255,.12); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#050a14; --surface:rgba(14,26,44,.72); --ink:#e6f1ff; --muted:#93a9c4; --line:#1e3350;
+  --accent:#3de0ff; --accent-ink:#021821; --soft:rgba(61,224,255,.12); color-scheme:dark;
+}
+:root[data-theme="dark"] body{background:radial-gradient(ellipse at 15% 0%,rgba(61,224,255,.10),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(120,80,255,.12),transparent 50%),var(--bg)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:2.5rem 1.25rem 4rem;display:grid;gap:2.5rem}
+@media(min-width:900px){.wrap{grid-template-columns:300px 1fr;gap:4.5rem;padding-top:4rem}}
+aside{align-self:start}
+@media(min-width:900px){aside{position:sticky;top:3rem}}
+h1{font:800 clamp(2.6rem,7vw,3.6rem)/0.98 var(--head);letter-spacing:-0.03em;margin:0 0 1.5rem}
+.role{font:500 1.15rem/1.35 var(--head);color:var(--accent);margin:0 0 1.5rem}
+.status{display:inline-block;background:var(--soft);color:var(--ink);border-radius:999px;padding:.3rem .85rem;font-size:.88rem;margin:0 0 1.75rem}
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.95rem}
+.contact span{color:var(--muted)}
+.btn{display:inline-block;margin-top:1.75rem;background:var(--accent);color:var(--accent-ink);padding:.65rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600}
+.btn:hover{filter:brightness(1.08)}
+h2{font:700 1.5rem/1.2 var(--head);letter-spacing:-0.01em;margin:0 0 1.25rem}
+section{margin-bottom:3.25rem}
+.summary{font-size:1.12rem;line-height:1.7;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.75rem}
+.fact{border-left:3px solid var(--accent);padding-left:.85rem}
+.fact b{display:block;font:700 1.05rem/1.3 var(--head)}
+.fact span{color:var(--muted);font-size:.9rem}
+.skills{display:grid;gap:0;border-top:1px solid var(--line)}
+.skill{display:grid;gap:.15rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+@media(min-width:640px){.skill{grid-template-columns:200px 1fr;gap:1.5rem}}
+.skill h3{margin:0;font:600 1rem/1.4 var(--head)}
+.skill p{margin:0;color:var(--muted);max-width:60ch}
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.job{position:relative;padding-bottom:2.2rem}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:calc(-1.6rem - 7px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job.current::before{background:var(--accent)}
+.job h3{margin:0;font:700 1.15rem/1.3 var(--head)}
+.job .org{color:var(--muted);margin:.1rem 0 .1rem}
+.job time{display:block;font-size:.9rem;color:var(--accent);font-weight:600;margin-bottom:.6rem}
+.job ul{margin:0;padding-left:1.1rem;max-width:66ch}
+.job li{margin-bottom:.4rem}
+.edu{display:grid;gap:1rem}
+.edu div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem}
+.edu b{display:block;font:600 1rem/1.35 var(--head)}
+.edu span{color:var(--muted);font-size:.92rem}
+footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:1.25rem}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+.btn{border:0;font:600 .95rem var(--body);cursor:pointer;margin-top:0}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.alt:hover{border-color:var(--accent);color:var(--accent);filter:none}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.nav{display:none;margin:2rem 0 0;padding:0;list-style:none;gap:.1rem}
+@media(min-width:900px){.nav{display:grid}}
+.nav a{display:block;padding:.35rem 0 .35rem .9rem;border-left:2px solid var(--line);color:var(--muted);text-decoration:none;font-weight:500}
+.nav a:hover{color:var(--ink)}
+.nav a.on{border-left-color:var(--accent);color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.chip{font:400 .88rem var(--body);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.25rem .75rem;cursor:pointer}
+.chip:hover{border-color:var(--accent)}
+.chip.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.chip.none{opacity:.5}
+.hint{color:var(--muted);font-size:.92rem;margin:-.5rem 0 1rem}
+.filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;background:var(--soft);border-radius:10px;padding:.6rem 1rem;margin-bottom:1.25rem;font-size:.95rem}
+.filterbar[hidden]{display:none}
+.filterbar button{background:none;border:0;color:var(--accent);font:600 .95rem var(--body);cursor:pointer;text-decoration:underline;padding:0}
+.expander{background:none;border:0;color:var(--accent);font:600 .92rem var(--body);cursor:pointer;margin:-.5rem 0 1rem;padding:0;text-decoration:underline}
+.js .job h3{cursor:pointer;display:flex;align-items:center;gap:.5rem;width:fit-content}
+.js .job h3::after{content:"";width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s;margin-top:-.2rem}
+.js .job.open h3::after{transform:rotate(225deg);margin-top:.25rem}
+.js .job:not(.open) ul{display:none}
+.job{transition:opacity .25s}
+.job.dim{opacity:.3}
+.job.hit h3{color:var(--accent)}
+.job mark{background:var(--soft);color:inherit;border-radius:3px;padding:0 .15rem}
+.fact b{font-variant-numeric:tabular-nums}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.edu div,.chip{backdrop-filter:blur(6px)}
+.bot-fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:62px;height:62px;border-radius:50%;border:1px solid var(--accent);background:var(--bg);color:var(--accent);cursor:pointer;box-shadow:0 0 20px rgba(61,224,255,.35);z-index:20;display:grid;place-items:center;padding:0}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bot-tip{position:fixed;right:5.2rem;bottom:calc(1.6rem + env(safe-area-inset-bottom,0px));background:var(--bg);color:var(--ink);border:1px solid var(--accent);border-radius:12px;padding:.5rem .8rem;font-size:.9rem;z-index:20;max-width:60vw}
+.bot-tip[hidden]{display:none}
+.bot-panel{position:fixed;right:1rem;bottom:calc(5.5rem + env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 2rem));max-height:min(560px,calc(100dvh - 8rem));display:none;flex-direction:column;background:var(--bg);border:1px solid var(--accent);border-radius:16px;z-index:21;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.bot-panel.open{display:flex}
+.bot-h{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;border-bottom:1px solid var(--line)}
+.bot-h b{display:block;font:700 1.05rem var(--head)}
+.bot-h span{font-size:.8rem;color:var(--muted)}
+.bot-h button{background:none;border:0;color:var(--ink);font-size:1.6rem;line-height:1;cursor:pointer}
+.bot-log{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem;font-size:.95rem}
+.msg{max-width:88%;padding:.55rem .8rem;border-radius:12px;line-height:1.5}
+.msg.bot{background:var(--soft);align-self:flex-start}
+.msg.me{background:var(--accent);color:var(--accent-ink);align-self:flex-end}
+.bot-q{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .7rem}
+.bot-in{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid var(--line)}
+.bot-in input{flex:1;min-width:0;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;font:400 16px var(--body)}
+.bot-in input:focus-visible{outline:2px solid var(--accent)}
+.bot-in .btn{padding:.5rem 1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{aside{position:static}body{background:#fff;color:#000}.btn,.bot-fab,.bot-panel,.bot-tip,#bg{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <h1>Rajesh Gurung</h1>
+    <ul class="contact">
+      <li><span>Location</span><br>Orange, NSW, Australia</li>
+      <li><span>Email</span><br><a href="mailto:tamuattrish@gmail.com">tamuattrish@gmail.com</a></li>
+      <li><span>LinkedIn</span><br><a href="https://www.linkedin.com/in/rajesh-gurung-2043ba16a" target="_blank" rel="noopener">rajesh-gurung-2043ba16a</a></li>
+    </ul>
+    <div class="tools">
+      <a class="btn" href="mailto:tamuattrish@gmail.com" id="mail">Get in touch</a>
+      <button class="btn alt" id="copy" type="button" hidden>Copy email</button>
+      <button class="btn alt" id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
+    </div>
+    <ul class="nav" id="nav">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p class="summary">I’m a Systems Officer with over three years of experience across healthcare, education and non-profit organisations. I specialise in managing and securing critical IT systems, ensuring they remain reliable, efficient and resilient while strengthening cybersecurity and supporting the people who depend on them every day.</p>
+      <div class="facts">
+        <div class="fact"><b>3+ years</b><span>Securing enterprise environments</span></div>
+        <div class="fact"><b>Security+ certified</b><span>CompTIA, plus CrowdStrike Falcon experience</span></div>
+        <div class="fact"><b>Azure and M365</b><span>Entra ID, Intune, Conditional Access</span></div>
+        <div class="fact"><b>Cisco networks</b><span>Firewalls, VPN, segmentation</span></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="hint" id="hint">Tap a skill to see which roles used it.</p>
+      <div class="skills">
+        <div class="skill"><h3>Security and compliance</h3><p>CrowdStrike Falcon, Sophos Endpoint Protection, vulnerability management, security incident response, MFA, Conditional Access, ICT policies and governance</p></div>
+        <div class="skill"><h3>Endpoint and identity</h3><p>Microsoft Intune (MDM/MAM), Entra ID (Azure AD), hybrid AD, Group Policy, SCCM, device compliance, application deployment</p></div>
+        <div class="skill"><h3>Cloud and virtualisation</h3><p>Azure VMs and Azure Backup, Microsoft 365 (Exchange Online, Teams, SharePoint), VMware vSphere, Hyper-V, Oracle VM</p></div>
+        <div class="skill"><h3>Networking</h3><p>Cisco routers, switches and firewalls, VPN, VLANs, SD-WAN, MPLS, RADIUS, IPv4/IPv6, network segmentation</p></div>
+        <div class="skill"><h3>Servers and automation</h3><p>Windows Server, DNS/DHCP, patch management, Veeam backup and disaster recovery, PowerShell scripting</p></div>
+        <div class="skill"><h3>Service and reporting</h3><p>Incident management, SLA-based resolution, risk and findings reporting, knowledge base authoring, cross-team collaboration</p></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="filterbar" id="bar" hidden role="status"><span id="barmsg"></span><button type="button" id="clear">Clear filter</button></div>
+      <ol class="timeline" id="tl">
+        <li class="job current">
+          <h3>IT System Officer</h3>
+          <p class="org">Marathon Health</p>
+          <time>Nov 2023 to present</time>
+          <ul>
+            <li>Monitor endpoint protection with CrowdStrike Falcon, handling real-time incident response, alert triage and vulnerability management under organisational ICT policies.</li>
+            <li>Administer Intune, Entra ID and Conditional Access policies, improving device compliance across a hybrid environment.</li>
+            <li>Manage Azure VMs, Azure AD and Azure Backup alongside on-premises Windows Server, Hyper-V and Veeam, identifying misconfigurations and applying secure baselines.</li>
+            <li>Test and maintain Veeam backup and disaster recovery, contributing to ICT audits and compliance reporting.</li>
+            <li>Support regional healthcare, education and NGO sites, including remote staff, and oversee the hardware lifecycle from procurement to asset management.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>ICT Service Desk Officer</h3>
+          <p class="org">Catholic Education Diocese of Bathurst</p>
+          <time>Mar 2023 to Nov 2023</time>
+          <ul>
+            <li>Delivered tier 1 and 2 support across a multisite education network.</li>
+            <li>Managed Microsoft 365 provisioning and permissions, and supported hybrid and remote collaboration tools.</li>
+            <li>Wrote knowledge base documentation to make support faster.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>Computer Systems Officer</h3>
+          <p class="org">TAFE</p>
+          <time>Apr 2022 to May 2023</time>
+          <ul>
+            <li>Managed Windows Server environments including Active Directory, DNS, DHCP and Group Policy.</li>
+            <li>Maintained VMware and Hyper-V infrastructure for high-availability systems.</li>
+            <li>Handled endpoint support, patching and deployment with SCCM, and configured VPNs and firewalls.</li>
+            <li>Supported backup, disaster recovery and compliance documentation.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>Technical Assistant</h3>
+          <p class="org">LEEP NGO</p>
+          <time>Feb 2022 to Mar 2023</time>
+          <ul>
+            <li>Provided remote and onsite IT support with a focus on digital literacy and secure computing.</li>
+            <li>Advised clients on IT risk prevention and basic cybersecurity hygiene.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>Network Engineer (casual)</h3>
+          <p class="org">Green Light Worldwide</p>
+          <time>Dec 2021 to Apr 2022</time>
+          <ul>
+            <li>Deployed and configured Cisco routers, switches, firewalls, SD-WAN and VPNs.</li>
+            <li>Remediated vulnerabilities and applied secure configurations and firmware updates.</li>
+            <li>Supported multi-site projects involving RADIUS, MFA and network segmentation.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>IT Support Technician (intern)</h3>
+          <p class="org">KC Infotech</p>
+          <time>Jul 2021 to Oct 2021</time>
+          <ul>
+            <li>Supported OS and hardware installations, cloning, preventative maintenance and minor repairs.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><b>CompTIA Security+</b><span>Industry certification</span></div>
+        <div><b>Bachelor of Network Security</b><span>Meadowbank TAFE, Sydney. 2017 to 2020</span></div>
+        <div><b>ACS Professional Year in ICT</b><span>QIBA, Sydney campus. 2020 to 2021</span></div>
+        <div><b>Diploma of Information Technology Networking</b><span>Meadowbank TAFE, Sydney. 2017</span></div>
+        <div><b>Certificate IV in Information Technology Networking</b><span>Meadowbank TAFE, Sydney. 2016</span></div>
+        <div><b>Certificate III in Information, Digital Media and Technology</b><span>Meadowbank TAFE, Sydney. 2016</span></div>
+      </div>
+    </section>
+
+    <footer>References available on request.</footer>
+  </main>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add('js');
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* Theme toggle */
+  var tbtn=$('#theme');
+  function setTheme(t,save){
+    root.setAttribute('data-theme',t);
+    tbtn.textContent=t==='dark'?'Light mode':'Dark mode';
+    tbtn.setAttribute('aria-pressed',t==='dark');
+    if(save){try{localStorage.setItem('rg-theme',t)}catch(e){}}
+  }
+  var saved=null;try{saved=localStorage.getItem('rg-theme')}catch(e){}
+  var sys=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+  tbtn.hidden=false;
+  setTheme(saved||'dark',false);
+  tbtn.onclick=function(){setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark',true)};
+
+  /* Copy email */
+  var cbtn=$('#copy');cbtn.hidden=false;
+  cbtn.onclick=function(){
+    var done=function(){cbtn.textContent='Copied';setTimeout(function(){cbtn.textContent='Copy email'},1800)};
+    try{navigator.clipboard.writeText('tamuattrish@gmail.com').then(done,function(){cbtn.textContent='Use the email link'})}
+    catch(e){cbtn.textContent='Use the email link'}
+  };
+
+  /* Experience: expand and collapse */
+  var jobs=$$('.job');
+  jobs.forEach(function(j,i){
+    var h=$('h3',j);h.tabIndex=0;h.setAttribute('role','button');
+    var set=function(o){j.classList.toggle('open',o);h.setAttribute('aria-expanded',o)};
+    set(i===0);
+    h.onclick=function(){set(!j.classList.contains('open'))};
+    h.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();h.click()}};
+  });
+  var ex=document.createElement('button');ex.type='button';ex.className='expander';ex.textContent='Expand all roles';
+  var allOpen=false;
+  ex.onclick=function(){allOpen=!allOpen;jobs.forEach(function(j){j.classList.toggle('open',allOpen);$('h3',j).setAttribute('aria-expanded',allOpen)});ex.textContent=allOpen?'Collapse all roles':'Expand all roles'};
+  $('#bar').parentNode.insertBefore(ex,$('#bar'));
+
+  /* Skills: clickable chips that filter the experience timeline */
+  var texts=jobs.map(function(j){return j.textContent.toLowerCase()});
+  var chips=[],active=null;
+  function keysOf(label){
+    var k=label.toLowerCase().replace(/\([^)]*\)/g,'').replace(/^microsoft /,'').trim();
+    return k.split(/ and |\//).map(function(s){return s.trim()}).filter(function(s){return s.length>2});
+  }
+  function matches(label){
+    var ks=keysOf(label);
+    return jobs.map(function(j,i){return ks.some(function(k){return texts[i].indexOf(k)>-1})});
+  }
+  $$('.skill p').forEach(function(p){
+    var parts=p.textContent.split(/,(?![^(]*\))/).map(function(s){return s.trim()}).filter(Boolean);
+    var wrap=document.createElement('div');wrap.className='chips';
+    parts.forEach(function(label){
+      var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=label;
+      var m=matches(label);b.m=m;
+      if(!m.some(Boolean))b.className+=' none';
+      b.setAttribute('aria-pressed','false');
+      b.onclick=function(){apply(active===b?null:b,true)};
+      chips.push(b);wrap.appendChild(b);
+    });
+    p.parentNode.replaceChild(wrap,p);
+  });
+  function apply(b,scroll){
+    active=b;
+    chips.forEach(function(c){c.classList.toggle('active',c===b);c.setAttribute('aria-pressed',c===b)});
+    var bar=$('#bar');
+    jobs.forEach(function(j,i){
+      var hit=b&&b.m[i];
+      j.classList.toggle('hit',!!hit);
+      j.classList.toggle('dim',!!b&&!hit);
+      if(b)j.classList.toggle('open',!!hit);
+    });
+    if(!b){bar.hidden=true;return}
+    var n=b.m.filter(Boolean).length;
+    $('#barmsg').textContent=n?(b.textContent+' appears in '+n+(n===1?' role':' roles')+'.'):('No role below lists '+b.textContent+' by name. It may appear in the skills summary only.');
+    bar.hidden=false;
+    if(scroll&&n){$('#experience').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+  }
+  $('#clear').onclick=function(){apply(null)};
+
+  /* Scroll-spy navigation */
+  var links=$$('#nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}
+      });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    $$('main section').forEach(function(s){io.observe(s)});
+  }
+
+  /* Count-up for the first fact */
+  var f=$('.fact b');
+  if(f&&window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var t0=null,dur=900;
+    var step=function(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);f.textContent=(1+Math.round(p*2))+'+ years';if(p<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step);
+  }
+})();
+</script>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="bot-tip" id="tip" hidden>Recruiter? Ask me about Rajesh.</div>
+<button class="bot-fab" id="fab" type="button" aria-label="Chat with TAMU" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 48 48" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 10V5"/><circle cx="24" cy="4" r="1.8" fill="currentColor"/><rect x="8" y="10" width="32" height="26" rx="9"/><circle class="eye" cx="18" cy="23" r="3" fill="currentColor" stroke="none"/><circle class="eye" cx="30" cy="23" r="3" fill="currentColor" stroke="none"/><path d="M19 30h10"/><path d="M4 22v6M44 22v6M16 40l-2 4M32 40l2 4"/></svg></button>
+<div class="bot-panel" id="panel" role="dialog" aria-label="TAMU chat">
+  <div class="bot-h"><div><b>TAMU</b><span>Answers come from Rajesh’s resume</span></div><button id="x" type="button" aria-label="Close chat">×</button></div>
+  <div class="bot-log" id="log" aria-live="polite"></div>
+  <div class="bot-q" id="qs"></div>
+  <div class="bot-in"><input id="in" type="text" placeholder="Ask a question" aria-label="Your question" autocomplete="off"><button class="btn" id="go" type="button">Send</button></div>
+</div>
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Network background */
+  var cv=$('#bg'),cx=cv.getContext('2d'),W,H,N=[],mx=-9999,my=-9999,dpr=Math.min(window.devicePixelRatio||1,2);
+  function size(){
+    W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.min(90,Math.round(W*H/16000));N=[];
+    for(var i=0;i<n;i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.4+.4});
+  }
+  function draw(){
+    var d=document.documentElement.getAttribute('data-theme')==='dark',c=d?'61,224,255':'11,110,106',a=d?1:.5;
+    cx.clearRect(0,0,W,H);
+    for(var i=0;i<N.length;i++){
+      var p=N[i];
+      if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+        if(mx>-999){var ax=mx-p.x,ay=my-p.y,ad=Math.sqrt(ax*ax+ay*ay);if(ad<220&&ad>30){var f=(1-ad/220)*.05;p.x+=ax*f;p.y+=ay*f}}}
+      cx.fillStyle='rgba('+c+','+(.65*a)+')';cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();
+      for(var j=i+1;j<N.length;j++){
+        var q=N[j],dx=p.x-q.x,dy=p.y-q.y,m=dx*dx+dy*dy;
+        if(m<14400){cx.strokeStyle='rgba('+c+','+((1-m/14400)*.28*a)+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
+      }
+    }
+    if(!rm&&mx>-999){
+      var g=cx.createRadialGradient(mx,my,0,mx,my,150);g.addColorStop(0,'rgba('+c+','+(.2*a)+')');g.addColorStop(1,'rgba('+c+',0)');
+      cx.fillStyle=g;cx.fillRect(mx-150,my-150,300,300);
+      for(var k=0;k<N.length;k++){var n=N[k],ex=n.x-mx,ey=n.y-my,em=ex*ex+ey*ey;
+        if(em<40000){cx.strokeStyle='rgba('+c+','+((1-em/40000)*.65*a)+')';cx.beginPath();cx.moveTo(mx,my);cx.lineTo(n.x,n.y);cx.stroke()}}
+    }
+    if(!rm)requestAnimationFrame(draw);
+  }
+  if(!rm){
+    addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY});
+    addEventListener('pointerup',function(e){if(e.pointerType!=='mouse'){mx=-9999;my=-9999}});
+    document.addEventListener('mouseleave',function(){mx=-9999;my=-9999});
+  }
+  size();draw();
+  addEventListener('resize',function(){size();if(rm)draw()});
+  $('#theme').addEventListener('click',function(){if(rm)draw()});
+
+  /* TAMU bot: answers come from the resume content only */
+  var M='<a href="mailto:tamuattrish@gmail.com">tamuattrish@gmail.com</a>';
+  var L='<a href="https://www.linkedin.com/in/rajesh-gurung-2043ba16a" target="_blank" rel="noopener">LinkedIn</a>';
+  var KB=[
+   {k:[' hello ',' hi ',' hey ','good morning'],a:'Hello! Ask me about Rajesh’s experience, skills, certifications or how to contact him.'},
+   {k:['summar','overview','introduce','who is','about rajesh','tell me about','profile'],a:'Rajesh is a systems officer. He looks after the systems people rely on every day and works on cybersecurity to keep them secure, with 3+ years across healthcare, education and NGO organisations.'},
+   {k:['current role','current job','marathon','right now','present','currently'],a:'Since Nov 2023 he has been IT System Officer at Marathon Health. He monitors endpoints with CrowdStrike Falcon, manages Intune, Entra ID and Conditional Access, runs Azure VMs and Backup alongside on-premises Windows Server, Hyper-V and Veeam, and supports regional healthcare, education and NGO sites.'},
+   {k:['experience','career','work history','roles','jobs','employ','worked'],a:'Six roles since 2021: IT System Officer at Marathon Health (2023 to now), ICT Service Desk Officer at Catholic Education Diocese of Bathurst, Computer Systems Officer at TAFE, Technical Assistant at LEEP NGO, Network Engineer (casual) at Green Light Worldwide, and an IT support internship at KC Infotech. Tap a role in the Experience section for details.'},
+   {k:['crowdstrike','vulnerab','incident','threat','endpoint','edr','sophos','cyber','alert','triage','security'],a:'On the security side, Rajesh handles CrowdStrike Falcon alert triage and incident response, vulnerability investigation and remediation tracking, Sophos endpoint protection, MFA and Conditional Access, and ICT policy and compliance reporting. He holds CompTIA Security+.'},
+   {k:['cloud','azure','m365','microsoft 365','intune','entra','identity','office 365'],a:'Cloud and identity: Azure VMs, Azure AD (Entra ID) and Azure Backup, Microsoft 365 (Exchange Online, Teams, SharePoint), Intune MDM/MAM, Conditional Access and hybrid AD. He also identifies and reports Azure misconfigurations and applies secure baselines.'},
+   {k:['network','cisco','firewall','vpn','vlan','sd-wan','radius','segmentation','routing'],a:'Networking: Cisco routers, switches and firewalls, VPNs, VLANs, SD-WAN, MPLS, RADIUS, IPv4/IPv6 and network segmentation. He deployed these at Green Light Worldwide and configured VPNs and firewalls at TAFE.'},
+   {k:['security+','comptia','cert','qualif','licen'],a:'Rajesh has completed CompTIA Security+. He also holds a Bachelor of Network Security, a Diploma and Certificate IV in IT Networking, and the ACS Professional Year in ICT.'},
+   {k:['education','degree','study','studied','bachelor','university','tafe','school','diploma'],a:'He holds a Bachelor of Network Security (Meadowbank TAFE, Sydney, 2017 to 2020), the ACS Professional Year in ICT at QIBA, plus a Diploma and Certificate IV in IT Networking and a Certificate III in Information, Digital Media and Technology.'},
+   {k:['script','powershell','automat'],a:'He uses PowerShell for administration, remediation and repeatable reporting tasks.'},
+   {k:['backup','veeam','disaster','recovery'],a:'He maintains and tests Veeam backup and disaster recovery systems at Marathon Health and contributes to ICT audits and compliance reporting.'},
+   {k:['health','industry','sector','ngo','education sector'],a:'He has worked across healthcare (Marathon Health), education (Catholic Education Diocese of Bathurst and TAFE) and the NGO sector (LEEP NGO), including supporting clinical and medical systems under privacy and risk requirements.'},
+   {k:['server','windows server','active directory','hyper-v','vmware','virtual'],a:'Server and virtualisation: Windows Server, Active Directory, DNS, DHCP, Group Policy, patching, Hyper-V, VMware vSphere and Oracle VM.'},
+   {k:['contact','email','hire','reach','interview','linkedin','talk','call','available','phone'],a:'Email is quickest: '+M+'. You can also find him on '+L+'.'},
+   {k:['thank'],a:'You’re welcome. If you’d like to take things further, email '+M+'.'}
+  ];
+  var FALL='I can only answer from what is on Rajesh’s resume, and I don’t have that detail. Please ask him directly at '+M+'.';
+  function reply(t){
+    var q=' '+t.toLowerCase().replace(/[^a-z0-9+\- ]/g,' ')+' ',best=null,bs=0;
+    KB.forEach(function(e){
+      var s=0;e.k.forEach(function(k){if(q.indexOf(k)>-1)s+=k.length});
+      if(s>bs){bs=s;best=e}
+    });
+    return best?best.a:FALL;
+  }
+  var log=$('#log'),inp=$('#in'),panel=$('#panel'),fab=$('#fab'),tip=$('#tip');
+  function add(cls,html,isText){
+    var d=document.createElement('div');d.className='msg '+cls;
+    if(isText)d.textContent=html;else d.innerHTML=html;
+    log.appendChild(d);log.scrollTop=log.scrollHeight;return d;
+  }
+  function ask(t){
+    t=t.trim();if(!t)return;
+    add('me',t,true);inp.value='';
+    var b=add('bot','…');
+    setTimeout(function(){b.innerHTML=reply(t);log.scrollTop=log.scrollHeight},rm?0:450);
+  }
+  [['Summarise his experience','summary'],['Security skills','security'],['Certifications','certifications'],['Cloud experience','cloud'],['How do I contact him?','contact']].forEach(function(x){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=x[0];
+    b.onclick=function(){ask(x[1]==='summary'?'Summarise his experience':x[0])};
+    $('#qs').appendChild(b);
+  });
+  add('bot','Hi, I’m TAMU, a quick guide to Rajesh’s resume. Pick a question or type your own.');
+  function toggle(o){
+    panel.classList.toggle('open',o);fab.setAttribute('aria-expanded',o);tip.hidden=true;
+    if(o)inp.focus();else fab.focus();
+  }
+  fab.onclick=function(){toggle(!panel.classList.contains('open'))};
+  $('#x').onclick=function(){toggle(false)};
+  $('#go').onclick=function(){ask(inp.value)};
+  inp.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();ask(inp.value)}};
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open'))toggle(false)});
+  setTimeout(function(){if(!panel.classList.contains('open')){tip.hidden=false;setTimeout(function(){tip.hidden=true},8000)}},2000);
+})();
+</script>
+</body>
+</html>
